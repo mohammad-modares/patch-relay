@@ -1,0 +1,11 @@
+{
+  "name": "patch-relay",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/server.test.mjs test/model.test.mjs"
+  },
+  "license": "MIT"
+}

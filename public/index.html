@@ -1,0 +1,5 @@
+<!doctype html><meta charset=utf-8><title>Patch Relay</title>
+<body style="font-family:system-ui;max-width:720px;margin:40px auto;padding:0 16px">
+<h1>Patch Relay</h1><p>Seeded issue: <code>add(2,3)</code> returns -1 instead of 5. One click patches and runs the real test suite.</p>
+<button id=b>Fix it</button><pre id=o></pre>
+<script>b.onclick=async()=>{o.textContent='Running…';const r=await fetch('/api/fix',{method:'POST'});o.textContent=JSON.stringify(await r.json(),null,2)}</script>
